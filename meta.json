@@ -1,0 +1,462 @@
+{
+ "id": "w245",
+ "repo": "tokisho-sekihekifu",
+ "repository": "https://github.com/boku-kai/tokisho-sekihekifu",
+ "title": "董其昌 赤壁賦",
+ "writer": "董其昌",
+ "script": "行書",
+ "era": "明",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/852817",
+   "title": "赤壁賦",
+   "year": 1882,
+   "source": "https://dl.ndl.go.jp/pid/852817",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852817/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/852817/images/001.jpg",
+     "thumb": "ndl/852817/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000001",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      472,
+      146,
+      2425,
+      3015
+     ]
+    },
+    {
+     "file": "ndl/852817/images/002.jpg",
+     "thumb": "ndl/852817/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000002",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      496,
+      160,
+      2439,
+      3015
+     ]
+    },
+    {
+     "file": "ndl/852817/images/003.jpg",
+     "thumb": "ndl/852817/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000003",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      482,
+      149,
+      2421,
+      3039
+     ]
+    },
+    {
+     "file": "ndl/852817/images/004.jpg",
+     "thumb": "ndl/852817/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000004",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      472,
+      135,
+      2414,
+      3042
+     ]
+    },
+    {
+     "file": "ndl/852817/images/005.jpg",
+     "thumb": "ndl/852817/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000005",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      506,
+      163,
+      2421,
+      3035
+     ]
+    },
+    {
+     "file": "ndl/852817/images/006.jpg",
+     "thumb": "ndl/852817/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000006",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      510,
+      163,
+      2407,
+      3025
+     ]
+    },
+    {
+     "file": "ndl/852817/images/007.jpg",
+     "thumb": "ndl/852817/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000007",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      496,
+      146,
+      2404,
+      3032
+     ]
+    },
+    {
+     "file": "ndl/852817/images/008.jpg",
+     "thumb": "ndl/852817/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000008",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      520,
+      146,
+      2411,
+      3032
+     ]
+    },
+    {
+     "file": "ndl/852817/images/009.jpg",
+     "thumb": "ndl/852817/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000009",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      531,
+      167,
+      2401,
+      3039
+     ]
+    },
+    {
+     "file": "ndl/852817/images/010.jpg",
+     "thumb": "ndl/852817/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000010",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      520,
+      167,
+      2397,
+      3039
+     ]
+    },
+    {
+     "file": "ndl/852817/images/011.jpg",
+     "thumb": "ndl/852817/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000011",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      531,
+      170,
+      2411,
+      3032
+     ]
+    },
+    {
+     "file": "ndl/852817/images/012.jpg",
+     "thumb": "ndl/852817/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000012",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      527,
+      167,
+      2407,
+      3039
+     ]
+    },
+    {
+     "file": "ndl/852817/images/013.jpg",
+     "thumb": "ndl/852817/thumbs/013.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000013",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      517,
+      167,
+      2394,
+      3018
+     ]
+    },
+    {
+     "file": "ndl/852817/images/014.jpg",
+     "thumb": "ndl/852817/thumbs/014.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000014",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      524,
+      170,
+      2418,
+      3008
+     ]
+    },
+    {
+     "file": "ndl/852817/images/015.jpg",
+     "thumb": "ndl/852817/thumbs/015.jpg",
+     "frame": 15,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000015",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      527,
+      163,
+      2404,
+      2994
+     ]
+    },
+    {
+     "file": "ndl/852817/images/016.jpg",
+     "thumb": "ndl/852817/thumbs/016.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000016",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      500,
+      153,
+      2411,
+      3011
+     ]
+    },
+    {
+     "file": "ndl/852817/images/017.jpg",
+     "thumb": "ndl/852817/thumbs/017.jpg",
+     "frame": 17,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000017",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      510,
+      149,
+      2425,
+      3004
+     ]
+    },
+    {
+     "file": "ndl/852817/images/018.jpg",
+     "thumb": "ndl/852817/thumbs/018.jpg",
+     "frame": 18,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000018",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      458,
+      212,
+      2362,
+      2949
+     ]
+    },
+    {
+     "file": "ndl/852817/images/019.jpg",
+     "thumb": "ndl/852817/thumbs/019.jpg",
+     "frame": 19,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000019",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      454,
+      187,
+      2359,
+      2973
+     ]
+    },
+    {
+     "file": "ndl/852817/images/020.jpg",
+     "thumb": "ndl/852817/thumbs/020.jpg",
+     "frame": 20,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000020",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      468,
+      180,
+      2366,
+      2983
+     ]
+    },
+    {
+     "file": "ndl/852817/images/021.jpg",
+     "thumb": "ndl/852817/thumbs/021.jpg",
+     "frame": 21,
+     "original": "https://dl.ndl.go.jp/api/iiif/852817/R0000021",
+     "width": 3469,
+     "height": 3326,
+     "rect": [
+      493,
+      229,
+      2366,
+      2945
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/852818",
+   "title": "赤壁賦",
+   "year": 1902,
+   "source": "https://dl.ndl.go.jp/pid/852818",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852818/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/852818/images/001.jpg",
+     "thumb": "ndl/852818/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/852818/R0000001",
+     "width": 3300,
+     "height": 3293,
+     "rect": [
+      449,
+      188,
+      2383,
+      3023
+     ]
+    },
+    {
+     "file": "ndl/852818/images/002.jpg",
+     "thumb": "ndl/852818/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/852818/R0000002",
+     "width": 3300,
+     "height": 3293,
+     "rect": [
+      432,
+      155,
+      2369,
+      3029
+     ]
+    },
+    {
+     "file": "ndl/852818/images/003.jpg",
+     "thumb": "ndl/852818/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/852818/R0000003",
+     "width": 3300,
+     "height": 3293,
+     "rect": [
+      449,
+      175,
+      2399,
+      3029
+     ]
+    },
+    {
+     "file": "ndl/852818/images/004.jpg",
+     "thumb": "ndl/852818/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/852818/R0000004",
+     "width": 3300,
+     "height": 3293,
+     "rect": [
+      452,
+      188,
+      2389,
+      2996
+     ]
+    },
+    {
+     "file": "ndl/852818/images/006.jpg",
+     "thumb": "ndl/852818/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/852818/R0000006",
+     "width": 3300,
+     "height": 3293,
+     "rect": [
+      449,
+      175,
+      2383,
+      2983
+     ]
+    },
+    {
+     "file": "ndl/852818/images/007.jpg",
+     "thumb": "ndl/852818/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/852818/R0000007",
+     "width": 3300,
+     "height": 3293,
+     "rect": [
+      436,
+      158,
+      2369,
+      2977
+     ]
+    },
+    {
+     "file": "ndl/852818/images/008.jpg",
+     "thumb": "ndl/852818/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/852818/R0000008",
+     "width": 3300,
+     "height": 3293,
+     "rect": [
+      429,
+      158,
+      2366,
+      2977
+     ]
+    },
+    {
+     "file": "ndl/852818/images/009.jpg",
+     "thumb": "ndl/852818/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/852818/R0000009",
+     "width": 3300,
+     "height": 3293,
+     "rect": [
+      436,
+      155,
+      2379,
+      2973
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 330,
+  "books": [
+   {
+    "book": "後赤壁賦 (1882 年の刊本)",
+    "year": "1882",
+    "source": "https://dl.ndl.go.jp/pid/852817",
+    "holder": "国立国会図書館",
+    "count": 330,
+    "scripts": {
+     "行書": 330
+    }
+   }
+  ]
+ }
+}
